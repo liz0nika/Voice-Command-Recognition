@@ -1,0 +1,9 @@
+torch
+torchaudio
+numpy
+scikit-learn
+matplotlib
+tqdm
+soundfile
+customtkinter
+sounddevice
